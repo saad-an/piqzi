@@ -9,11 +9,11 @@ export const socials = [
     },
     {
         "name": "GitHub",
-        "link": "https://github.com/piqzi"
+        "link": "https://github.com/saad-an"
     },
     {
         "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/piqzi"
+        "link": "https://www.linkedin.com/in/saad-an"
     },
     {
         "name": "Instagram",
